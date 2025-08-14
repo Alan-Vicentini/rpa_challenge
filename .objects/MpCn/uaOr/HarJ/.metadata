@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Desafio RPA",
+  "Type": "Screen",
+  "Id": "HarJCAJhHUGD4cxlK9jItQ",
+  "Reference": "x_8lA00l20KFLcY6osU9zA/HarJCAJhHUGD4cxlK9jItQ",
+  "ParentRef": "x_8lA00l20KFLcY6osU9zA/uaOrUwbQ0kaTVM5UZE8prw",
+  "Created": "2025-08-04T15:17:48.6053177Z",
+  "Updated": "2025-08-04T15:17:48.6053177Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

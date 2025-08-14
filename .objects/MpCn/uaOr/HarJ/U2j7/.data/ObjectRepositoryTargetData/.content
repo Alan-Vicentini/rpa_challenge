@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M8rLUJ7C5EKw1nQj0wa_5A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com" CVScreenId="1e1cbcdc-5c3c-4d5a-ba2c-79377d74953d" DesignTimeRectangle="19, 658, 316, 54" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Começar' /&gt;" Guid="68a54a37-90a7-4631-9ab9-19433be84193" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Desafio RPA' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fa2a98b6406c3983d30ec4adbee7ddaa.png" xmlns="">0-ZpNrSXjSkmk_deE4B9Oog</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

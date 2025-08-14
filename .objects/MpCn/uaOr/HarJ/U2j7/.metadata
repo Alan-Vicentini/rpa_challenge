@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Start",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "U2j7wjvlqkSD-3y-ZI24Rw",
+  "Reference": "x_8lA00l20KFLcY6osU9zA/U2j7wjvlqkSD-3y-ZI24Rw",
+  "ParentRef": "x_8lA00l20KFLcY6osU9zA/HarJCAJhHUGD4cxlK9jItQ",
+  "Created": "2025-08-04T15:56:29.915775Z",
+  "Updated": "2025-08-04T15:56:29.915775Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
